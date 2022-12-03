@@ -1,0 +1,3 @@
+# Bienvenidos a la Wiki de FixTep!
+
+FixTep es un proyecto que consiste en una página web que tiene el objetivo de...
