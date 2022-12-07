@@ -2,3 +2,13 @@
 
 Este proyecto fue construido utilizando las siguientes tecnologías:
 * [React JS](https://es.reactjs.org/)
+* [React Bootstrap](https://react-bootstrap.github.io/)
+* [Firabase](https://firebase.google.com/?hl=es)
+* [Firestore](https://firebase.google.com/docs/firestore)
+* [Yup](https://www.npmjs.com/package/yup)
+* [Sweetalert2](https://sweetalert2.github.io/)
+* [React Router Dom](https://reactrouter.com/docs/en/v6/getting-started/overview)
+* [Sass](https://sass-lang.com/)
+* [React-Redux](https://react-redux.js.org/)
+* [Git](https://git-scm.com/)
+* [GitHub](https://github.com/)
