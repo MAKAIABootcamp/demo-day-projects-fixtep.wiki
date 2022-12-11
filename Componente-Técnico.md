@@ -25,3 +25,20 @@ El agendamiento de cita lo podrán realizar acorde al horario de disponibilidad 
 
 ## Filtro categorías
 El filtro lo podrá hacer por profesión
+
+# Usuario contratista
+El contratista podrá ponerse en contacto con el administrador para ser agregado a la página.
+
+# Usuario administrador
+
+## Agregar contratista
+Se podrá registrar al contratista con todos los datos necesarios para que sea vista por los usuarios.
+
+## Editar contratista
+En caso de que halla alguna equivocación de los datos del contratista, el administrador podrá hacer ajustes a dichos datos.
+
+## Eliminar contratista
+En caso de que el contratista ya no quiera prestar sus servicios, el administrador podrá eliminar al contratista.
+
+## Ver citas agendadas
+El administrador podrá ver las citas que hayan agendado los usuarios.
