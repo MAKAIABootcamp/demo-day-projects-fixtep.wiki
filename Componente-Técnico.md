@@ -21,7 +21,7 @@ Este proyecto fue construido utilizando las siguientes tecnologías:
 En la pagina web, se listan todos los contratistas que prestan sus servicios, el usuario puede ver los detalles de los contratistas dando click en la imagen.
 
 ## Agendamiento de cita
-El agendamiento de cita lo podrán realizar acorde al horario de disponibilidad del contratista, podrá ver si su cita fue agendada.
+El agendamiento de cita lo podrán realizar acorde al horario de disponibilidad del contratista, podrá ver si su cita fue agendada exitosamente. 
 
 ## Filtro categorías
 El filtro lo podrá hacer por profesión
