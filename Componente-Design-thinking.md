@@ -3,6 +3,6 @@
 
 Se identificó el problema mediante la experiencia de una conocida, que tuvo un daño en su hogar y no sabia a quién recurrir para arreglarlo.
 
-[Prototipo de Media Fidelidad (Mockups)](https://marvelapp.com/whiteboard/GJo85Ebz8GGRu7DHG8Wc)
+## [Prototipo de Media Fidelidad (Mockups)](https://marvelapp.com/whiteboard/GJo85Ebz8GGRu7DHG8Wc)
 
 Prototipo visual en el cual se definió la estructuración y funcionalidades principales del proyecto.
