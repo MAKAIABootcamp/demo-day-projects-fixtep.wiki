@@ -1,4 +1,4 @@
-## Generalidades
+# Generalidades
 
 Este proyecto fue construido utilizando las siguientes tecnologías:
 * [React JS](https://es.reactjs.org/)
@@ -13,9 +13,15 @@ Este proyecto fue construido utilizando las siguientes tecnologías:
 * [Git](https://git-scm.com/)
 * [GitHub](https://github.com/)
 
-## Características
+# Características
 
-# Usuario 
+## Usuario 
 
 ## Contratistas para contactar
-En la pagina web, se listan todos los contratistas que se pueden contactar o agendar una cita, el usuario puede ver los detalles de los contratistas dando click en la imagen.
+En la pagina web, se listan todos los contratistas que prestan sus servicios, el usuario puede ver los detalles de los contratistas dando click en la imagen.
+
+## Agendamiento de cita
+El agendamiento de cita lo podrán realizar acorde al horario de disponibilidad del contratista, podrá ver si su cita fue agendada.
+
+## Filtro categorías
+El filtro lo podrá hacer por profesión
