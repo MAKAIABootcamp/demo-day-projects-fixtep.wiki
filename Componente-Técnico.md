@@ -12,6 +12,8 @@ Este proyecto fue construido utilizando las siguientes tecnologías:
 * [React-Redux](https://react-redux.js.org/)
 * [Git](https://git-scm.com/)
 * [GitHub](https://github.com/)
+* [Lottie](https://lottiefiles.com/)
+* [Cloudinary](https://cloudinary.com/)
 
 # Características
 
